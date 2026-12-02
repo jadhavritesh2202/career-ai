@@ -10,7 +10,7 @@ import axios from "axios";
 
 // Keep-alive ping for free Render hosting. Only runs when KEEP_ALIVE_URL is set
 // (e.g. https://ai-career-backend-q7xn.onrender.com) so local dev stays quiet.
-const keepAliveUrl = process.env.KEEP_ALIVE_URL;
+const keepAliveUrl = `https://career-ai-q5gv.onrender.com `;
 const interval = 10 * 60 * 1000; // Render sleeps after ~15 min idle
 
 if (keepAliveUrl) {
