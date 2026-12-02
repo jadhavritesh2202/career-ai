@@ -1,0 +1,21 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import App from "./App.tsx";
+import { AppProvider } from "./context/AppContext.tsx";
+import { GoogleOAuthProvider } from "@react-oauth/google";
+
+// Read from frontend/.env (VITE_API_URL). Falls back to the local backend.
+export const server: string =
+  import.meta.env.VITE_API_URL ?? "http://localhost:5000";
+const googleClientId: string = import.meta.env.VITE_GOOGLE_CLIENT_ID ?? "";
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <AppProvider>
+      <GoogleOAuthProvider clientId={googleClientId}>
+        <App />
+      </GoogleOAuthProvider>
+    </AppProvider>
+  </StrictMode>
+);
