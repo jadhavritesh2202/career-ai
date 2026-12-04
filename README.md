@@ -136,4 +136,4 @@ Open http://localhost:5173. The backend runs on http://localhost:5000.
 
 ## Author
 
-**Your Name** – [GitHub](https://github.com/<jadhavritesh2202>) · [LinkedIn](<linkedin.com/in/ritesh-jadhav22>)
+**Your Name** – [GitHub](https://github.com/jadhavritesh2202) · [LinkedIn](<linkedin.com/in/ritesh-jadhav22>)
